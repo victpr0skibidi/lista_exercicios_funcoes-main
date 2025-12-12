@@ -5,6 +5,18 @@
     */
 
     //ENTRADA
+    function calcularFatorial(numero) {
+    let fatorial= 1;
+    for (let i= 2; i<= numero; i++) {
+        fatorial*= i;
+    }
+    return fatorial;
+}
+
+let numero= Number(prompt(`insira um número inteiro para calcular o fatorial:`));
+let resultado= calcularFatorial(numero);
+
+alert(`o fatorial de ${numero} é ${resultado}`);
 
 
     //PROCESSAMENTO

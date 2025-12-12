@@ -7,7 +7,16 @@
 
     //ENTRADA
 
+    function calcularIMC(peso, altura) {
+    return peso / (altura * altura);
+}
 
+let peso= Number(prompt(`digite seu peso em kg:`));
+let altura= Number(prompt(`digite sua altura em metros:`));
+
+let imc= calcularIMC(peso, altura);
+
+alert(`seu IMC é ${imc.toFixed(2)}`);
     //PROCESSAMENTO
 
 

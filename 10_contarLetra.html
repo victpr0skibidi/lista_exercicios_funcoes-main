@@ -6,6 +6,25 @@
     */
 
     //ENTRADA
+    function contarLetra(frase, letra) {
+    let contador= 0;
+    frase= frase.toLowerCase();
+    letra= letra.toLowerCase();
+
+    for (let i= 0; i<frase.length; i++) {
+        if (frase[i]=== letra) {
+            contador++;
+        }
+    }
+    return contador;
+}
+
+let fraseUsuario= prompt(`insira uma frase ou palavra:`);
+let letraUsuario= prompt(`insira a letra que deseja contar:`);
+
+let total= contarLetra(fraseUsuario, letraUsuario);
+
+alert(`aletra "${letraUsuario}" aparece ${total} vezes na frase.`);
 
 
     //PROCESSAMENTO

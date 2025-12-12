@@ -5,6 +5,26 @@
     */
 
     //ENTRADA
+    function verificarPrimo(numero) {
+    if(numero<= 1) {
+        return false;
+    }
+    for(let i= 2; i<= Math.sqrt(numero); i++) {
+        if(numero % i=== 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
+let numeroUsuario= Number(prompt(`insira um número inteiro:`));
+let resultado= verificarPrimo(numeroUsuario);
+
+if (resultado) {
+    alert(`o número ${numeroUsuario} é primo.`);
+} else {
+    alert(`o número ${numeroUsuario} não é primo.`);
+}
 
 
     //PROCESSAMENTO
